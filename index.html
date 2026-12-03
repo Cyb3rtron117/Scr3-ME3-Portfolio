@@ -1,988 +1,737 @@
 <!doctype html>
 
 <html>
-  <head>
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <title>Dian Portfolio</title>
-    <meta name="description" content="" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-      crossorigin="anonymous"
-    />
-    <!-- Place these scripts at the end of the body tag -->
-    <script>
-      window.formspree =
-        window.formspree ||
-        function () {
-          (formspree.q = formspree.q || []).push(arguments);
-        };
-      formspree("initForm", {
-        formElement: "#my-form",
-        formId: "xgojzkon",
-      });
-    </script>
-    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
-    <link rel="stylesheet" href="styles.css" />
 
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="images/favicons/apple-touch-icon.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="images/favicons/favicon-32x32.png"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="16x16"
-      href="images/favicons/favicon-16x16.png"
-    />
-    <link rel="manifest" href="site.json" />
-  </head>
-  <body>
-    <nav
-      class="navbar fixed-top navbar-expand-lg bg-body-tertiary bg-dark border-bottom border-body"
-      data-bs-theme="dark"
-    >
-      <div class="container-fluid">
-        <a class="navbar-brand" href="#">Dian</a>
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Dian Portfolio</title>
+  <meta name="description" content="" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  <!-- Place these scripts at the end of the body tag -->
+  <script>
+    window.formspree =
+      window.formspree ||
+      function () {
+        (formspree.q = formspree.q || []).push(arguments);
+      };
+    formspree("initForm", {
+      formElement: "#my-form",
+      formId: "xgojzkon",
+    });
+  </script>
+  <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+  <link rel="stylesheet" href="styles.css" />
 
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarSupportedContent"
-          aria-controls="navbarSupportedContent"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav me-auto gap-3">
-            <a
-              id="home_button"
-              class="nav-link active"
-              aria-current="page"
-              data-bs-toggle="tooltip"
-              data-bs-title="Return to Home"
-              data-bs-placement="bottom"
-              href="#home"
-              >Home</a
-            >
+  <!-- Highlight.js styling-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
 
-            <a
-              id="about_button"
-              class="nav-link"
-              data-bs-toggle="tooltip"
-              data-bs-title="Find Out More"
-              data-bs-placement="bottom"
-              href="#about"
-              >About</a
-            >
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/csharp.min.js"></script>
 
-            <a
-              id="portfolio_button"
-              class="nav-link"
-              data-bs-toggle="tooltip"
-              data-bs-title="See My Work"
-              data-bs-placement="bottom"
-              href="#portfolio"
-              >Portfolio</a
-            >
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicons/favicon-16x16.png" />
+  <link rel="manifest" href="site.json" />
+</head>
 
-            <a
-              id="contact_button"
-              class="nav-link"
-              data-bs-toggle="tooltip"
-              data-bs-title="Contact Me"
-              data-bs-placement="bottom"
-              href="#contact"
-              >Contact</a
-            >
-          </ul>
-          <ul class="navbar-nav ms-auto">
-            <a
-              class="navbar-brand"
-              id="contact_button_popup"
-              data-bs-toggle="tooltip"
-              data-bs-title="Message Me"
-              data-bs-placement="bottom"
-              target="_blank"
-            >
-              <img
-                src="images/logos/mail icon.png"
-                alt="Mail"
-                width="30"
-                height="30"
-              />
-            </a>
-            <a
-              class="navbar-brand"
-              data-bs-toggle="tooltip"
-              data-bs-title="LinkedIn"
-              data-bs-placement="bottom"
-              href="https://www.linkedin.com/in/dian-ehrke-23bb7b403/"
-              target="_blank"
-            >
-              <img
-                src="images/logos/linkedin-logo.png"
-                alt="LinkedIn"
-                width="30"
-                height="30"
-              />
-            </a>
-            <a
-              class="navbar-brand"
-              data-bs-toggle="tooltip"
-              data-bs-title="Github"
-              data-bs-placement="bottom"
-              href="https://github.com/Cyb3rtron117"
-              target="_blank"
-            >
-              <img
-                src="images/logos/GitHub_Invertocat_White_Clearspace.png"
-                alt="GitHub"
-                width="30"
-                height="30"
-              />
-            </a>
-            <a
-              class="navbar-brand"
-              data-bs-toggle="tooltip"
-              data-bs-title="Itch.io"
-              data-bs-placement="bottom"
-              href="https://cyb3rtron-117.itch.io/"
-              target="_blank"
-            >
-              <img
-                src="images/logos/itchio-logo-textless-white.png"
-                alt="Itch"
-                width="30"
-                height="30"
-              />
-            </a>
-          </ul>
-        </div>
-      </div>
-    </nav>
+<body>
+  <nav class="navbar fixed-top navbar-expand-lg bg-body-tertiary bg-dark border-bottom border-body"
+    data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Dian</a>
 
-    <div id="homepage" class="pages">
-      <h1 id="hp_h1">I am Dian Ehrke</h1>
-      <h2 id="hp_h2">Gameplay Programmer</h2>
-      <div id="hp_divider"></div>
-      <div id="hp_buttons" class="d-flex flex-column flex-md-row gap-3">
-        <button class="hp_button btn btn-outline-light" onclick="showAbout()">
-          About
-        </button>
-        <button
-          class="hp_button btn btn-outline-light"
-          onclick="showPortfolio()"
-        >
-          Portfolio
-        </button>
-        <button class="hp_button btn btn-outline-light" onclick="showContact()">
-          Contact
-        </button>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto gap-3">
+          <a id="home_button" class="nav-link active" aria-current="page" data-bs-toggle="tooltip"
+            data-bs-title="Return to Home" data-bs-placement="bottom" href="#home">Home</a>
+
+          <a id="about_button" class="nav-link" data-bs-toggle="tooltip" data-bs-title="Find Out More"
+            data-bs-placement="bottom" href="#about">About</a>
+
+          <a id="portfolio_button" class="nav-link" data-bs-toggle="tooltip" data-bs-title="See My Work"
+            data-bs-placement="bottom" href="#portfolio">Portfolio</a>
+
+          <a id="contact_button" class="nav-link" data-bs-toggle="tooltip" data-bs-title="Contact Me"
+            data-bs-placement="bottom" href="#contact">Contact</a>
+        </ul>
+        <ul class="navbar-nav ms-auto">
+          <a class="navbar-brand" id="contact_button_popup" data-bs-toggle="tooltip" data-bs-title="Message Me"
+            data-bs-placement="bottom" target="_blank">
+            <img src="images/logos/mail icon.png" alt="Mail" width="30" height="30" />
+          </a>
+          <a class="navbar-brand" data-bs-toggle="tooltip" data-bs-title="LinkedIn" data-bs-placement="bottom"
+            href="https://www.linkedin.com/in/dian-ehrke-23bb7b403/" target="_blank">
+            <img src="images/logos/linkedin-logo.png" alt="LinkedIn" width="30" height="30" />
+          </a>
+          <a class="navbar-brand" data-bs-toggle="tooltip" data-bs-title="Github" data-bs-placement="bottom"
+            href="https://github.com/Cyb3rtron117" target="_blank">
+            <img src="images/logos/GitHub_Invertocat_White_Clearspace.png" alt="GitHub" width="30" height="30" />
+          </a>
+          <a class="navbar-brand" data-bs-toggle="tooltip" data-bs-title="Itch.io" data-bs-placement="bottom"
+            href="https://cyb3rtron-117.itch.io/" target="_blank">
+            <img src="images/logos/itchio-logo-textless-white.png" alt="Itch" width="30" height="30" />
+          </a>
+        </ul>
       </div>
     </div>
+  </nav>
 
-    <div id="about_page" class="pages" style="display: none">
-      <div id="about_content" class="d-flex flex-column flex-md-row gap-4">
-        <img id="PFP" src="images/backgrounds/Pfp.jpg" alt="Pfp" />
-        <div id="about_text">
-          <h1>Hello, I'm Dian Ehrke</h1>
-          <div>
-            I am a Gameplay Programmer based in South Africa, currently pursuing
-            a Bachelor's Degree in Game Design.<br />
-            <br />
-            I have a passion for both playing and creating games, and I am
-            constantly seeking opportunities to expand my knowledge and improve
-            my skills.
-            <br />I enjoy solving complex problems through code and bringing
-            interactive experiences to life.
-            <br />
-            <br />
-            My interest in game development began at a young age through
-            creative activities such as building with LEGO. As I grew older, I
-            started experimenting with Minecraft commands and custom creations,
-            which sparked my fascination with programming and game systems.
-            <br />This passion ultimately led me to pursue a career in game
-            development, where I can transform ideas into engaging and
-            interactive experiences.
-            <br />
-            <br />
-            In 2025, I completed a Higher Certificate in Game Design and
-            Production at SAE Institute.
-            <br />Building on that foundation, I am currently continuing my
-            studies toward a Bachelor's Degree in Game Design.<br />
-            <br />
-            Skills<br />
-            <ul>
-              <li>Gameplay Programming</li>
-              <li>Creative Problem Solving</li>
-              <li>Game Systems Design</li>
-              <li>Debugging and Optimization</li>
-              <li>Team Collaboration</li>
-            </ul>
-            Programming Languages<br />
-            <ul>
-              <li>C#</li>
-              <li>JavaScript</li>
-              <li>HTML</li>
-            </ul>
-            Game Unity Engines<br />
-            <ul>
-              <li>Unity</li>
-            </ul>
-            Software & Tools
-            <ul>
-              <li>GitHub</li>
-              <li>Visual Studio</li>
-              <li>Visual Studio Code</li>
-              <li>Blender</li>
-              <li>Figma</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div id="portfolio_page" class="pages" style="display: none">
-      <div id="PPHeading">
-        <h1>Games I worked on:</h1>
-        <p>Click on capsules to learn more</p>
-      </div>
-      <div
-        id="PPGames"
-        class="row row-cols-1 row-cols-md-4 row-cols-lg-4 row-cols-xl-4 row-cols-xxl-4 justify-content-center gap-4"
-      >
-        <button id="capsule1" class="game_capsule col" onclick="showGame1()">
-          <img
-            class="capsule_image"
-            src="images/games/CtD/CtD Poster2.png"
-            alt="Game1"
-          />
-          <p>Clear the Deep!</p>
-        </button>
-        <button id="capsule2" class="game_capsule col" onclick="showGame2()">
-          <img
-            class="capsule_image"
-            src="images/games/deckloop/Deckloop Image.png"
-            alt="Game2"
-          />
-          <p>Deckloop!</p>
-        </button>
-
-        <button id="capsule3" class="game_capsule col" onclick="showGame3()">
-          <img
-            class="capsule_image"
-            src="images/games/Bloodcraft/BloodCraft Poster 2.png"
-            alt="Game3"
-          />
-          <p>BloodCraft</p>
-        </button>
-
-        <button id="capsule4" class="game_capsule col" onclick="showGame4()">
-          <img
-            class="capsule_image"
-            src="images/games/extinction/EXTINCTION Poster 2.png"
-            alt="Game4"
-          />
-          <p>EXTINCTION</p>
-        </button>
-
-        <button id="capsule4" class="game_capsule col" onclick="showGame5()">
-          <img
-            class="capsule_image"
-            src="images/games/game hist/GameHist Poster2.png"
-            alt="Game5"
-          />
-          <p>Game Hist</p>
-        </button>
-      </div>
-    </div>
-
-    <div id="contact_page" class="pages gap-4" style="display: none">
-      <h1>Contact Me:</h1>
-      <div class="contact_apps_links">
-        <a
-          class="app_icon"
-          data-bs-toggle="tooltip"
-          data-bs-title="Itch"
-          data-bs-placement="bottom"
-          target="_blank"
-          href="https://cyb3rtron-117.itch.io/"
-        >
-          <img
-            src="images/logos/itchio-logo-textless-white.png"
-            alt="Itch"
-            width="100%"
-            height="100%"
-          />
-        </a>
-        <a
-          class="app_icon"
-          data-bs-toggle="tooltip"
-          data-bs-title="GitHub"
-          data-bs-placement="bottom"
-          target="_blank"
-          href="https://github.com/Cyb3rtron117"
-        >
-          <img
-            src="images/logos/GitHub_Invertocat_White_Clearspace.png"
-            alt="GitHub"
-            width="100%"
-            height="100%"
-          />
-        </a>
-        <a
-          class="app_icon"
-          data-bs-toggle="tooltip"
-          data-bs-title="LinkedIn"
-          data-bs-placement="bottom"
-          target="_blank"
-          href="https://www.linkedin.com/in/dian-ehrke-23bb7b403/"
-        >
-          <img
-            src="images/logos/linkedin-logo.png"
-            alt="LinkedIn"
-            width="100%"
-            height="100%"
-          />
-        </a>
-      </div>
-      <div class="contact_email">
-        <img class="app_icon" src="images/logos/mail icon.png" alt="Mail" />
-        <div>dianehrke192@gmail.com</div>
-      </div>
-      Or:
-      <button
-        class="hp_button btn btn-outline-light"
-        onclick="showContactPopup()"
-      >
-        Send a Message:
+  <div id="homepage" class="pages">
+    <h1 id="hp_h1">I am Dian Ehrke</h1>
+    <h2 id="hp_h2">Gameplay Programmer</h2>
+    <div id="hp_divider"></div>
+    <div id="hp_buttons" class="d-flex flex-column flex-md-row gap-3">
+      <button class="hp_button btn btn-outline-light" onclick="showAbout()">
+        About
+      </button>
+      <button class="hp_button btn btn-outline-light" onclick="showPortfolio()">
+        Portfolio
+      </button>
+      <button class="hp_button btn btn-outline-light" onclick="showContact()">
+        Contact
       </button>
     </div>
-
-    <div id="contact_popup" style="display: none">
-      <div id="popup_content">
-        <img src="images/logos/X icon.png" id="popup_content_x" />
-
-        <div class="center">
-          <div data-fs-success>Thanks for your submission!</div>
-          <div data-fs-error>
-            Oops! There was a problem submitting your form.
-          </div>
-          <form id="my-form">
-            <h1>Leave a Message:</h1>
-            <p>Your Name:</p>
-            <input class="fs-input wide" id="name" name="name" required />
-            <p>Email:</p>
-            <input class="wide" type="email" id="email" name="email" data-fs-field />
-            <span data-fs-error="email"></span>
-            <p>Message:</p>
-            <input class="wide" type="text" id="message" name="message" data-fs-field />
-            <span  data-fs-error="message"></span>
-            <br>
-            <br>
-            <button
-              class="hp_button btn btn-outline-light"
-              type="submit"
-              data-fs-submit-btn
-            >
-              Submit
-            </button>
-          </form>
-        </div>
-      </div>
-      <div id="popup_background"></div>
-    </div>
-
-    <div id="copyright">
-      <div id="copyright_inner">
-        <div>
-          <a
-            href="https://www.flaticon.com/free-icons/email"
-            title="email icons"
-            target="_blank"
-            >Email icon by Freepik - Flaticon</a
-          >
-        </div>
-
-        <div>
-          &copy; Dian Ehrke
-          <div id="current_year">2026</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="Game_Popup" id="Game_Popup1" style="display: none">
-      <button class="Game_back btn btn-outline-light" onclick="hideGames()">
-        Back
-      </button>
-      <div class="Game_top d-flex flex-column flex-md-row gap-5">
-        <img
-          class="game_image"
-          src="images/games/CtD/CtD Poster.png"
-          alt="GameImg"
-        />
-        <div class="Top_text">
-          <h1>Clear the Deep!</h1>
-          <p>18/04/25 - 25/06/25</p>
-          <p>Unity Engine</p>
-          <p>Solo</p>
-          <p>Semester 1</p>
-        </div>
-      </div>
-      <div class="game_divider"></div>
-      <div class="Game_about">
-        <h1>About the game:</h1>
-        <div>
-          In this 2D game, the ocean has been littered with barrels. The player,
-          a submarine, has to find all the barrels they can within 90s and bring
-          it back to the boat to salvage. <br />
-          Along the way, the player can encounter different dangers and some
-          unusual barrels.<br />
-          <br />
-          This game was developed at the start of my studies, and after it was
-          handed in in June, I continued to improve the game and its mechanics
-          up until recently<br />
-          I was even able to show it off at my University's showcase event, and
-          at a Game dev Meetup
-        </div>
-        <h1>My Contribution:</h1>
-        <div>
-          After having learnt the fundamentals of scripting in C#, we were
-          tasked to create a mechanic for a game, and then develop the game
-          further.<br />
-          This game's main focus was a grabbing mechanic. The player would be
-          able to move around the map to find barrels. These could then be
-          picked up and moved around.<br />
-          <br />
-          The first version of the mechanic worked, but was heavily flawed. The
-          player could pick up two barrels at once if they were close enough,
-          and would constantly teleport to the right spot, rather than being
-          parented. When I returned to improve the game, the grabbing mechanic
-          was rewritten with new knowledge that I learned from participating in
-          a Game Jam earlier this year. <br />
-          <br />
-          This fixed the barrel issue, and allowed me to improve the visuals of
-          a grabbed item to better communicate the idea. The mechanic was also
-          reduced from being spread across 3 different scripts to being
-          contained in only 1. <br />
-          The movement system was also rewritten two times; the first to adapt
-          the input to Unity's new input system, and the second to optimise the
-          script.
-          <br />
-          I also created a spawning mechanic for the barrels, allowing random
-          barrels to spawn in different spots, with the mechanic being triggered
-          when the barrel is collected. The player could also collect points,
-          which would be displayed upon winning/losing
-        </div>
-        <div class="contribution_images d-flex flex-column flex-md-row gap-3">
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image big"
-              src="images/games/CtD/Ctd old grab.png"
-              alt="GameImg"
-            />
-            <p>Old grabbing script</p>
-          </div>
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image small"
-              src="images/games/CtD/Ctd old barrel.gif"
-              alt="GameImg"
-            />
-            <p>In-Game</p>
-          </div>
-        </div>
-        <div class="contribution_images d-flex flex-column flex-md-row gap-3">
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image big"
-              src="images/games/CtD/CtD new grab script.png"
-              alt="GameImg"
-            />
-            <p>New grabbing Script</p>
-          </div>
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image small"
-              src="images/games/CtD/Ctd new barrel.gif"
-              alt="GameImg"
-            />
-            <p>In-Game</p>
-          </div>
-        </div>
-        <div>
-          The terrain tiles were created by
-          <a
-            target="_blank"
-            href="https://sporge.itch.io/coral-beach-2d-tileset"
-            >Sporge</a
-          >
-          on Itch.io, however, I designed the rest of the assets. <br />
-          <br />
-          You can see the Itch page for this game
-          <a target="_blank" href="https://cyb3rtron-117.itch.io/clear-the-deep"
-            >Here</a
-          >.
-        </div>
-      </div>
-    </div>
-    <div class="Game_Popup" id="Game_Popup2" style="display: none">
-      <button class="Game_back btn btn-outline-light" onclick="hideGames()">
-        Back
-      </button>
-      <div class="Game_top d-flex flex-column flex-md-row gap-5">
-        <img
-          class="game_image"
-          src="images/games/deckloop/Deckloop Poster.png"
-          alt="GameImg"
-        />
-        <div class="Top_text">
-          <h1>Deckloop</h1>
-          <p>30/07/25 - 29/11/25</p>
-          <p>Unity Engine</p>
-          <p>2 Person Team</p>
-          <p>Semester 2</p>
-        </div>
-      </div>
-      <div class="game_divider"></div>
-      <div class="Game_about">
-        <h1>About the game:</h1>
-        <div>
-          In this 3D game, the player is trapped in a timeloop, forced to relive
-          the same 60s. <br />
-          Throughout the map there are different colour-coded doors, each with a
-          corresponding keycard hidden somewhere. The player must find these
-          items, and progress through the loops to break free of this loop.<br />
-          <br />
-          This game has a big focus on speedrunning, and the mechanics reflect
-          that. The player can sprint, and throw cards across gaps to open doors
-          that would take too long to open manually. It is even possible to beat
-          the level in 60s<br />
-          <br />
-          The game was created by me and another classmate, and we had the whole
-          semester to create it. <br />
-        </div>
-        <h1>My Contribution:</h1>
-        <div>
-          For this game, I created a lot of the systems, such as picking up and
-          throwing cards, and unlocking different doors. I also created the
-          movement system and time loop mechanic. <br />
-          My teammate helped to create the foundations for the card reader
-          system and the different functions each would have, and I refined it
-          further and fixed errors when they occured. <br />
-          I was also the lead in level design and created the tutorials.
-        </div>
-        <div>
-          We wanted to achieve more with the game, however with the time
-          constraints we were happy with the product. <br />
-          We were able to show it off at our University's showcase event, and at
-          a Game dev Meetup <br />
-          <br />
-          You can see the Itch page for this game
-          <a target="_blank" href="https://cyb3rtron-117.itch.io/deckloop"
-            >Here</a
-          >.
-        </div>
-      </div>
-    </div>
-    <div class="Game_Popup" id="Game_Popup3" style="display: none">
-      <button class="Game_back btn btn-outline-light" onclick="hideGames()">
-        Back
-      </button>
-      <div class="Game_top d-flex flex-column flex-md-row gap-5">
-        <img
-          class="game_image"
-          src="images/games/Bloodcraft/BloodCraft Poster.png"
-          alt="GameImg"
-        />
-        <div class="Top_text">
-          <h1>BloodCraft</h1>
-          <p>12/08/25 - 17/11/25</p>
-          <p>Unity Engine</p>
-          <p>Solo</p>
-          <p>Semester 2</p>
-        </div>
-      </div>
-      <div class="game_divider"></div>
-      <div class="Game_about">
-        <h1>About the game:</h1>
-        <div>
-          BloodCraft is a 2D crafting game with a unique twist, where the player
-          has to reach the end of a level through challenging combat. <br />
-          Along the way, enemies drop resources that you can use to craft
-          materials to aid you in your journey. But, be careful to not craft too
-          much, because each recipe takes some health too. <br />
-          <br />
-          The game was centered around a mechanic that we had to create
-          ourselves. I chose to create a crafting system that also takes the
-          player's health into the recipe.<br />
-          The assignments were mostly focused around creating the mechanic, and
-          our final assignemnt assessed whether we could successfully create a
-          game that incorporated this mechanic.<br />
-        </div>
-        <h1>My Contribution:</h1>
-        <div>
-          I looked at a few other games to see how each of them handeled
-          crafting in a different way.<br />
-          I looked at ASTRONEER (System Era Softworks 2016), VOLCANOIDS
-          (Volcanoid 2019), TERRATECH (Payload Studios 2018) and Minecraft
-          (Mojang Studios 2009)<br />
-          Minecraft (Mojang Studios 2009) inspired me the most, however, the
-          other games helped brainstorming about unique twists I could add.<br />
-          <br />
-          To craft, the player has to find a crafting station, and upon
-          interacting with it, it brings up the player's inventory and crafting
-          UI. The player can select from a bunch of items to craft, and each
-          item shows the required materials below the catalogue <br />
-          The crafting works with each item in the crafter containing a recipe
-          with lists of items needed, what images to display, and how many items
-          are needed. <br />
-          These requirements then get sent to the crafter's required materials
-          to display this information to the player, and to have a recipe to
-          compare the players inventory to when deciding whether or not to craft
-          an item.<br />
-          The system was created using string comparison, which I later realised
-          was not very efficient. By then, the whole system would have needed to
-          be rebuilt to fix it, which I unfortunately did not have the time
-          for.<br />
-          <br />
-          I also designed an inventory system, so the player can store
-          materials, and also added the ability to equip weapons, shields and
-          armour, each affecting the player's and enemy's damage and damage
-          reduction ability. <br />
-          The combat system was also created to accomodate 3 different classes
-          of weapons, and would switch between the correct damage and hitbox
-          depending on the equipped weapon. <br />
-
-          To make the characters move, I used a list of waypoints the characters can travel to, and used Unity's Agent components with an extension to make it 2D compatible to make them move towards it.
-          This allowed me to set different priority levels for the characters so that they do not run into each other, and they could navigate around the map and corners if the navmesh was baked.
-        </div>
-        <div class="contribution_images d-flex flex-column flex-md-row gap-3">
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image big"
-              src="images/games/Bloodcraft/bloodcraft enem1.png"
-              alt="GameImg"
-            />
-            <p>Enemy movement script pt1</p>
-          </div>
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image big"
-              src="images/games/Bloodcraft/bloodcraft enem2.png"
-              alt="GameImg"
-            />
-            <p>Enemy movement script pt2</p>
-          </div>
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image big"
-              src="images/games/Bloodcraft/BC pathing.gif"
-              alt="GameImg"
-            />
-            <p>Enemy Movement</p>
-          </div>
-        </div>
-        <div class="contribution_images d-flex flex-column flex-md-row gap-3">
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image big"
-              src="images/games/Bloodcraft/bloodcraft crafting.gif"
-              alt="GameImg"
-            />
-            <p>Crafting In-action</p>
-          </div>
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image big"
-              src="images/games/Bloodcraft/Bloodcraft bts.png"
-              alt="GameImg"
-            />
-            <p>Some behind-the-scenes for the crafting</p>
-          </div>
-        </div>
-        <div class="contribution_images d-flex flex-column flex-md-row gap-3">
-          <div class="contribution_stuff">
-            <video src="videos/bloodcraft craft script.mp4" controls preload="auto" class="contribution_video"></video>
-            <p>The crafting script</p>
-          </div>
-        </div>
-        
-        
-        <div>
-          For now, the game just contains 1 level and a tutorial. If I were to
-          revisit the game, I would recreate the crafting to be more efficient
-          and spend a little more time to add more items and test out balancing.
-          <br />
-          <br />
-          There is currently no Itch page
-        </div>
-      </div>
-    </div>
-    <div class="Game_Popup" id="Game_Popup4" style="display: none">
-      <button class="Game_back btn btn-outline-light" onclick="hideGames()">
-        Back
-      </button>
-      <div class="Game_top d-flex flex-column flex-md-row gap-5">
-        <img
-          class="game_image"
-          src="images/games/extinction/EXTINCTION Poster.png"
-          alt="GameImg"
-        />
-        <div class="Top_text">
-          <h1>EXTINCTION</h1>
-          <p>14/03/25 - 26/06/25</p>
-          <p>Unity Engine</p>
-          <p>Solo</p>
-          <p>Semester 1</p>
-        </div>
-      </div>
-      <div class="game_divider"></div>
-      <div class="Game_about">
-        <h1>About the game:</h1>
-        <div>
-          This game was created at the start of my studies, and was my first
-          attempt at creating a 2d game in Unity. <br />
-          In this game, dinosaurs have been discovered by scientists. These
-          dinosaurs were studied and eventually, broke out and caused havoc
-          around the world. <br />
-          As a last-ditch effort, scientists created a time machine, and a robot
-          specifically designed to kill the dinosaurs, and sent them back in
-          time.<br /><br />
-          Now, a few million years in the past, their goal is to burn
-          everything, and cause: Extinction!
-        </div>
-        <h1>My Contribution:</h1>
-        <div>
-          I designed everything in this game, save for the forest background and
-          the audio. <br />
-          I designed the 2d movement, and created a jetpack for the player to
-          use to be able to make large jumps and cross gaps. The player could
-          also shoot fireballs out of their hands, and also use the weapon as a
-          flamethrower.<br />
-          The flamethrower and the jetpack both used the same fuel resource, and
-          the player would have to replenish the fuel by siphoning from other
-          dead robots.<br />
-          The ideal game would have the dead robots be the player's past failed
-          attempts, however, I could not add it in time for submission. <br />
-          <br />
-          The enemies in this game were not very advanced, but still had good
-          logic. The dinosaurs could jump, switch directions randomly, and
-          attack the player. They could also chase the player if they were in
-          the enemy's view. The player could also escape the dinosaurs, and they
-          would go back to patrolling.<br />
-          The enemies occasionally get stuck, however, I would rather rewrite
-          the whole system than fix the bug.<br />
-          <br />
-          For this game specifically, I went out of my way to learn about
-          Unity's rule tiles and their limitations. I wanted the level to be
-          burnable, since the player's arsenal consited of only fire-based
-          weaponry. <br />
-          I then learned how to make different rule tiles connect from a
-          tutorial by
-          <a href="https://www.youtube.com/watch?v=FwOxLkJTXag" target="_blank"
-            >VinarkDev</a
-          >
-          on YouTube, and set it up to work with the player's weapons.
-        </div>
-        <div class="contribution_images d-flex flex-column flex-md-row gap-3">
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image"
-              src="images/games/extinction/ex 2.gif"
-              alt="GameImg"
-            />
-            <p>Main weapon</p>
-          </div>
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image"
-              src="images/games/extinction/ex 3.gif"
-              alt="GameImg"
-            />
-            <p>Flamethrower and tiles being burnt</p>
-          </div>
-        </div>
-        <div class="contribution_images d-flex flex-column flex-md-row gap-3">
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image"
-              src="images/games/extinction/ex 4.gif"
-              alt="GameImg"
-            />
-            <p>Health and Fuel Pickup</p>
-          </div>
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image"
-              src="images/games/extinction/raptor prefab menu.png"
-              alt="GameImg"
-            />
-            <p>Raptor components</p>
-          </div>
-        </div>
-        <div class="contribution_images d-flex flex-column flex-md-row gap-3">          
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image big"
-              src="images/games/extinction/raptor move code.png"
-              alt="GameImg"
-            />
-            <p>Raptor move script pt1</p>
-          </div>
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image big"
-              src="images/games/extinction/raptor move code 2.PNG"
-              alt="GameImg"
-            />
-            <p>Raptor move script pt2</p>
-          </div>
-        </div>
-        <div>
-          There is a lot I still want to fix about the game, like adding more
-          complex navigation to the raptors, and make the boss more interesting
-          with different phases and attacks.<br />
-          The game may not be optimised or bug-free, but I am proud of my first
-          attempt, and how far I went to learn new skills. <br />
-          <br />
-          There is currently no Itch page while I fix some issues
-        </div>
-      </div>
-    </div>
-    <div class="Game_Popup" id="Game_Popup5" style="display: none">
-      <button class="Game_back btn btn-outline-light" onclick="hideGames()">
-        Back
-      </button>
-      <div class="Game_top d-flex flex-column flex-md-row gap-5">
-        <img
-          class="game_image"
-          src="images/games/game hist/GameHist Poster.png"
-          alt="GameImg"
-        />
-        <div class="Top_text">
-          <h1>History of Turn-Based Games</h1>
-          <p>22/05/26 - 08/06/26</p>
-          <p>Unity Engine</p>
-          <p>4 Person Team</p>
-          <p>Year 2, Semester 1</p>
-        </div>
-      </div>
-      <div class="game_divider"></div>
-      <div class="Game_about">
-        <h1>About the game:</h1>
-        <div>
-          The original brief for this assignemnt was to look at 80 years of
-          history for any game genre, and create a timeline from it.<br />
-          Other groups did exactly that, and some prensented these in class as
-          big presentations.<br />
-          However, I wanted to create something more interactive than a static
-          timeline and a presentation. So I wondered: "Why not make it a
-          game?"<br />
-          After convincing my 3 other classmates, we started creating the game
-          that the Lecturer can play in-class. <br />
-          <br />
-          In this game, the player fights enemies that loosely resemble
-          characters or information from a game on the timeline. The fights are
-          a pre-recorded animation with no player input, but it fits the spirit
-          of turn-based combat<br />
-          After defeating the enemy in turn-based combat, the player reads the
-          "loot" that the enemy dropped, and gets the information of the
-          game.<br />
-          The game consists of 4 seasons, each covering the part of the timeline
-          each group member collected information on, and the player travels
-          between these seasons to progress.
-        </div>
-        <h1>My Contribution:</h1>
-        <div>
-          I created the game, since my group members had little experience with
-          the Unity Game engine. It is worth noting that my group consisted of 2
-          First Year students.<br />
-          I designed all the systems and scripts in the game, such as making the
-          player move, interacting with enemies and so on.<br />
-          One feature that I created for Quality-of-Life was a complete
-          fast-travel system between scenes. I noticed that if the player were
-          to backtrack to a previous scene, the scene would be completely reset,
-          with the player having to fight the same enemies.<br />
-          So, I created a system that keeps track of which enemies the player
-          fought previously, and kept track of which side of the level the
-          player should spawn on. This feature was unfortunately never tested by
-          the Lecturer, but I felt that without it, the game felt incomplete.
-        </div>
-        <div class="contribution_images d-flex flex-column flex-md-row gap-3">
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image"
-              src="images/games/game hist/GH Fight.gif"
-              alt="GameImg"
-            />
-            <p>Fight animation</p>
-          </div>
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image"
-              src="images/games/game hist/GH Fast-travel.gif"
-              alt="GameImg"
-            />
-            <p>In-game Fast Travel</p>
-          </div>
-        </div>
-        <div class="contribution_images d-flex flex-column flex-md-row gap-3">
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image"
-              src="images/games/game hist/Fast Travel1.png"
-              alt="GameImg"
-            />
-            <p>Fast Travel pt1</p>
-          </div>
-          <div class="contribution_stuff">
-            <img
-              class="contribution_image"
-              src="images/games/game hist/Fast Travel2.png"
-              alt="GameImg"
-            />
-            <p>Fast Travel pt2</p>
-          </div>
-        </div>
-        <div>
-          For this project, I knew I could not make the game alone, and I could
-          not leave my group members out of the process. So, I taught them how
-          to use Unity's rule tiles to create their levels, and showed them how
-          to create the enemies and use the script I created to swap out the
-          correct enemy in the fighting animation. I also taught them how to use
-          GitHub's repository system, since all 4 members should be able to work
-          on the project at any given time. <br />
-          <br />
-          There is currently no Itch page
-        </div>
-      </div>
-    </div>
-
-     <div class="character-viewport-trap">
-      <img src="images/backgrounds/Rectangle 9.png" alt="character" id="game_char" />
   </div>
 
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-      crossorigin="anonymous"
-    ></script>
-    <script src="main.js" defer></script>
-  </body>
+  <div id="about_page" class="pages" style="display: none">
+    <div id="about_content" class="d-flex flex-column flex-md-row gap-4">
+      <img id="PFP" src="images/backgrounds/Pfp.jpg" alt="Pfp" />
+      <div id="about_text">
+        <h1>Hello, I'm Dian Ehrke</h1>
+        <div>
+          I am a Gameplay Programmer based in South Africa, currently pursuing
+          a Bachelor's Degree in Game Design.<br />
+          <br />
+          I have a passion for both playing and creating games, and I am
+          constantly seeking opportunities to expand my knowledge and improve
+          my skills.
+          <br />I enjoy solving complex problems through code and bringing
+          interactive experiences to life.
+          <br />
+          <br />
+          My interest in game development began at a young age through
+          creative activities such as building with LEGO. As I grew older, I
+          started experimenting with Minecraft commands and custom creations,
+          which sparked my fascination with programming and game systems.
+          <br />This passion ultimately led me to pursue a career in game
+          development, where I can transform ideas into engaging and
+          interactive experiences.
+          <br />
+          <br />
+          In 2025, I completed a Higher Certificate in Game Design and
+          Production at SAE Institute.
+          <br />Building on that foundation, I am currently continuing my
+          studies toward a Bachelor's Degree in Game Design.<br />
+          <br />
+          Skills<br />
+          <ul>
+            <li>Gameplay Programming</li>
+            <li>Creative Problem Solving</li>
+            <li>Game Systems Design</li>
+            <li>Debugging and Optimization</li>
+            <li>Team Collaboration</li>
+          </ul>
+          Programming Languages<br />
+          <ul>
+            <li>C#</li>
+            <li>JavaScript</li>
+            <li>HTML</li>
+          </ul>
+          Game Unity Engines<br />
+          <ul>
+            <li>Unity</li>
+          </ul>
+          Software & Tools
+          <ul>
+            <li>GitHub</li>
+            <li>Visual Studio</li>
+            <li>Visual Studio Code</li>
+            <li>Blender</li>
+            <li>Figma</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="portfolio_page" class="pages" style="display: none">
+    <div id="PPHeading">
+      <h1>Games I worked on:</h1>
+      <p>Click on capsules to learn more</p>
+    </div>
+    <div id="PPGames"
+      class="row row-cols-1 row-cols-md-4 row-cols-lg-4 row-cols-xl-4 row-cols-xxl-4 justify-content-center gap-4">
+      <button id="capsule1" class="game_capsule col" onclick="showGame1()">
+        <img class="capsule_image" src="images/games/CtD/CtD Poster2.png" alt="Game1" />
+        <p>Clear the Deep!</p>
+      </button>
+      <button id="capsule2" class="game_capsule col" onclick="showGame2()">
+        <img class="capsule_image" src="images/games/deckloop/Deckloop Image.png" alt="Game2" />
+        <p>Deckloop!</p>
+      </button>
+
+      <button id="capsule3" class="game_capsule col" onclick="showGame3()">
+        <img class="capsule_image" src="images/games/Bloodcraft/BloodCraft Poster 2.png" alt="Game3" />
+        <p>BloodCraft</p>
+      </button>
+
+      <button id="capsule4" class="game_capsule col" onclick="showGame4()">
+        <img class="capsule_image" src="images/games/extinction/EXTINCTION Poster 2.png" alt="Game4" />
+        <p>EXTINCTION</p>
+      </button>
+
+      <button id="capsule4" class="game_capsule col" onclick="showGame5()">
+        <img class="capsule_image" src="images/games/game hist/GameHist Poster2.png" alt="Game5" />
+        <p>Game Hist</p>
+      </button>
+    </div>
+  </div>
+
+  <div id="contact_page" class="pages gap-4" style="display: none">
+    <h1>Contact Me:</h1>
+    <div class="contact_apps_links">
+      <a class="app_icon" data-bs-toggle="tooltip" data-bs-title="Itch" data-bs-placement="bottom" target="_blank"
+        href="https://cyb3rtron-117.itch.io/">
+        <img src="images/logos/itchio-logo-textless-white.png" alt="Itch" width="100%" height="100%" />
+      </a>
+      <a class="app_icon" data-bs-toggle="tooltip" data-bs-title="GitHub" data-bs-placement="bottom" target="_blank"
+        href="https://github.com/Cyb3rtron117">
+        <img src="images/logos/GitHub_Invertocat_White_Clearspace.png" alt="GitHub" width="100%" height="100%" />
+      </a>
+      <a class="app_icon" data-bs-toggle="tooltip" data-bs-title="LinkedIn" data-bs-placement="bottom" target="_blank"
+        href="https://www.linkedin.com/in/dian-ehrke-23bb7b403/">
+        <img src="images/logos/linkedin-logo.png" alt="LinkedIn" width="100%" height="100%" />
+      </a>
+    </div>
+    <div class="contact_email">
+      <img class="app_icon" src="images/logos/mail icon.png" alt="Mail" />
+      <div>dianehrke192@gmail.com</div>
+    </div>
+    Or:
+    <button class="hp_button btn btn-outline-light" onclick="showContactPopup()">
+      Send a Message:
+    </button>
+  </div>
+
+  <div id="contact_popup" style="display: none">
+    <div class="popup_content">
+      <img src="images/logos/X icon.png" class="popup_content_x" id="contact_popup_x" />
+
+      <div class="center">
+        <div data-fs-success>Thanks for your submission!</div>
+        <div data-fs-error>
+          Oops! There was a problem submitting your form.
+        </div>
+        <form id="my-form">
+          <h1>Leave a Message:</h1>
+          <p>Your Name:</p>
+          <input class="fs-input wide" id="name" name="name" required />
+          <p>Email:</p>
+          <input class="wide" type="email" id="email" name="email" data-fs-field />
+          <span data-fs-error="email"></span>
+          <p>Message:</p>
+          <input class="wide" type="text" id="message" name="message" data-fs-field />
+          <span data-fs-error="message"></span>
+          <br>
+          <br>
+          <button class="hp_button btn btn-outline-light" type="submit" data-fs-submit-btn>
+            Submit
+          </button>
+        </form>
+      </div>
+    </div>
+    <div class="popup_background" id="contact_popup_background"></div>
+  </div>
+
+  <div id="copyright">
+    <div id="copyright_inner">
+      <div>
+        <a href="https://www.flaticon.com/free-icons/email" title="email icons" target="_blank">Email icon by Freepik -
+          Flaticon</a>
+      </div>
+
+      <div>
+        &copy; Dian Ehrke
+        <div id="current_year">2026</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="Game_Popup" id="Game_Popup1" style="display: none">
+    <button class="Game_back btn btn-outline-light" onclick="hideGames()">
+      Back
+    </button>
+    <div class="Game_top d-flex flex-column flex-md-row gap-5">
+      <img class="game_image" src="images/games/CtD/CtD Poster.png" alt="GameImg" />
+      <div class="Top_text">
+        <h1>Clear the Deep!</h1>
+        <p>18/04/25 - 25/06/25</p>
+        <p>Unity Engine</p>
+        <p>Solo</p>
+        <p>Semester 1</p>
+      </div>
+    </div>
+    <div class="game_divider"></div>
+    <div class="Game_about">
+      <h1>About the game:</h1>
+      <div>
+        In this 2D game, the ocean has been littered with barrels. The player,
+        a submarine, has to find all the barrels they can within 90s and bring
+        it back to the boat to salvage. <br />
+        Along the way, the player can encounter different dangers and some
+        unusual barrels.<br />
+        <br />
+        This game was developed at the start of my studies, and after it was
+        handed in in June, I continued to improve the game and its mechanics
+        up until recently<br />
+        I was even able to show it off at my University's showcase event, and
+        at a Game dev Meetup
+      </div>
+      <h1>My Contribution:</h1>
+      <div>
+        After having learnt the fundamentals of scripting in C#, we were
+        tasked to create a mechanic for a game, and then develop the game
+        further.<br />
+        This game's main focus was a grabbing mechanic. The player would be
+        able to move around the map to find barrels. These could then be
+        picked up and moved around.<br />
+        <br />
+        The first version of the mechanic worked, but was heavily flawed. The
+        player could pick up two barrels at once if they were close enough,
+        and would constantly teleport to the right spot, rather than being
+        parented. When I returned to improve the game, the grabbing mechanic
+        was rewritten with new knowledge that I learned from participating in
+        a Game Jam earlier this year. <br />
+        <br />
+        This fixed the barrel issue, and allowed me to improve the visuals of
+        a grabbed item to better communicate the idea. The mechanic was also
+        reduced from being spread across 3 different scripts to being
+        contained in only 1. <br />
+        The movement system was also rewritten two times; the first to adapt
+        the input to Unity's new input system, and the second to optimise the
+        script.
+        <br />
+        I also created a spawning mechanic for the barrels, allowing random
+        barrels to spawn in different spots, with the mechanic being triggered
+        when the barrel is collected. The player could also collect points,
+        which would be displayed upon winning/losing
+      </div>
+
+      <div class="script_container"> <!--Script 1-->
+        <div class="script_dropdown" id="CtD_script_1_toggle">
+          <span>View old C# Script</span>
+          <span class="dropdown_arrow">▼</span>
+        </div>
+
+        <div class="script_dropdown_content" id="CtD_script_1_content">
+
+          <pre><code id="CtD_code_1" class="language-csharp"></code></pre>
+
+        </div>
+
+        <h4>In-Game</h4>
+        <img class="contribution_image small" src="images/games/CtD/Ctd old barrel.gif" alt="GameImg" />
+      </div>
+      
+
+      <div class="script_container"> <!--Script 2-->
+        <div class="script_dropdown" id="CtD_script_2_toggle">
+          <span>View new C# Script</span>
+          <span class="dropdown_arrow">▼</span>
+        </div>
+
+        <div class="script_dropdown_content" id="CtD_script_2_content">
+
+          <pre><code id="CtD_code_2" class="language-csharp"></code></pre>
+
+        </div>
+
+        <h4>In-Game</h4>
+        <img class="contribution_image small" src="images/games/CtD/Ctd new barrel.gif" alt="GameImg" />
+
+      </div>
+
+      <div>
+        The terrain tiles were created by
+        <a target="_blank" href="https://sporge.itch.io/coral-beach-2d-tileset">Sporge</a>
+        on Itch.io, however, I designed the rest of the assets. <br />
+        <br />
+        You can see the Itch page for this game
+        <a target="_blank" href="https://cyb3rtron-117.itch.io/clear-the-deep">Here</a>.
+      </div>
+    </div>
+  </div>
+  <div class="Game_Popup" id="Game_Popup2" style="display: none">
+    <button class="Game_back btn btn-outline-light" onclick="hideGames()">
+      Back
+    </button>
+    <div class="Game_top d-flex flex-column flex-md-row gap-5">
+      <img class="game_image" src="images/games/deckloop/Deckloop Poster.png" alt="GameImg" />
+      <div class="Top_text">
+        <h1>Deckloop</h1>
+        <p>30/07/25 - 29/11/25</p>
+        <p>Unity Engine</p>
+        <p>2 Person Team</p>
+        <p>Semester 2</p>
+      </div>
+    </div>
+    <div class="game_divider"></div>
+    <div class="Game_about">
+      <h1>About the game:</h1>
+      <div>
+        In this 3D game, the player is trapped in a timeloop, forced to relive
+        the same 60s. <br />
+        Throughout the map there are different colour-coded doors, each with a
+        corresponding keycard hidden somewhere. The player must find these
+        items, and progress through the loops to break free of this loop.<br />
+        <br />
+        This game has a big focus on speedrunning, and the mechanics reflect
+        that. The player can sprint, and throw cards across gaps to open doors
+        that would take too long to open manually. It is even possible to beat
+        the level in 60s<br />
+        <br />
+        The game was created by me and another classmate, and we had the whole
+        semester to create it. <br />
+      </div>
+      <h1>My Contribution:</h1>
+      <div>
+        For this game, I created a lot of the systems, such as picking up and
+        throwing cards, and unlocking different doors. I also created the
+        movement system and time loop mechanic. <br />
+        My teammate helped to create the foundations for the card reader
+        system and the different functions each would have, and I refined it
+        further and fixed errors when they occured. <br />
+        I was also the lead in level design and created the tutorials.
+      </div>
+      <div>
+        We wanted to achieve more with the game, however with the time
+        constraints we were happy with the product. <br />
+        We were able to show it off at our University's showcase event, and at
+        a Game dev Meetup <br />
+        <br />
+        You can see the Itch page for this game
+        <a target="_blank" href="https://cyb3rtron-117.itch.io/deckloop">Here</a>.
+      </div>
+    </div>
+  </div>
+  <div class="Game_Popup" id="Game_Popup3" style="display: none">
+    <button class="Game_back btn btn-outline-light" onclick="hideGames()">
+      Back
+    </button>
+    <div class="Game_top d-flex flex-column flex-md-row gap-5">
+      <img class="game_image" src="images/games/Bloodcraft/BloodCraft Poster.png" alt="GameImg" />
+      <div class="Top_text">
+        <h1>BloodCraft</h1>
+        <p>12/08/25 - 17/11/25</p>
+        <p>Unity Engine</p>
+        <p>Solo</p>
+        <p>Semester 2</p>
+      </div>
+    </div>
+    <div class="game_divider"></div>
+    <div class="Game_about">
+      <h1>About the game:</h1>
+      <div>
+        BloodCraft is a 2D crafting game with a unique twist, where the player
+        has to reach the end of a level through challenging combat. <br />
+        Along the way, enemies drop resources that you can use to craft
+        materials to aid you in your journey. But, be careful to not craft too
+        much, because each recipe takes some health too. <br />
+        <br />
+        The game was centered around a mechanic that we had to create
+        ourselves. I chose to create a crafting system that also takes the
+        player's health into the recipe.<br />
+        The assignments were mostly focused around creating the mechanic, and
+        our final assignemnt assessed whether we could successfully create a
+        game that incorporated this mechanic.<br />
+      </div>
+      <h1>My Contribution:</h1>
+      <div>
+        I looked at a few other games to see how each of them handeled
+        crafting in a different way.<br />
+        I looked at ASTRONEER (System Era Softworks 2016), VOLCANOIDS
+        (Volcanoid 2019), TERRATECH (Payload Studios 2018) and Minecraft
+        (Mojang Studios 2009)<br />
+        Minecraft (Mojang Studios 2009) inspired me the most, however, the
+        other games helped brainstorming about unique twists I could add.<br />
+        <br />
+        To craft, the player has to find a crafting station, and upon
+        interacting with it, it brings up the player's inventory and crafting
+        UI. The player can select from a bunch of items to craft, and each
+        item shows the required materials below the catalogue <br />
+        The crafting works with each item in the crafter containing a recipe
+        with lists of items needed, what images to display, and how many items
+        are needed. <br />
+        These requirements then get sent to the crafter's required materials
+        to display this information to the player, and to have a recipe to
+        compare the players inventory to when deciding whether or not to craft
+        an item.<br />
+        The system was created using string comparison, which I later realised
+        was not very efficient. By then, the whole system would have needed to
+        be rebuilt to fix it, which I unfortunately did not have the time
+        for.<br />
+        <br />
+        I also designed an inventory system, so the player can store
+        materials, and also added the ability to equip weapons, shields and
+        armour, each affecting the player's and enemy's damage and damage
+        reduction ability. <br />
+        The combat system was also created to accomodate 3 different classes
+        of weapons, and would switch between the correct damage and hitbox
+        depending on the equipped weapon. <br />
+
+        To make the characters move, I used a list of waypoints the characters can travel to, and used Unity's Agent
+        components with an extension to make it 2D compatible to make them move towards it.
+        This allowed me to set different priority levels for the characters so that they do not run into each other, and
+        they could navigate around the map and corners if the navmesh was baked.
+      </div>
+      <div class="contribution_images d-flex flex-column flex-md-row gap-3">
+        <div class="contribution_stuff">
+          <img class="contribution_image big" src="images/games/Bloodcraft/bloodcraft enem1.png" alt="GameImg" />
+          <p>Enemy movement script pt1</p>
+        </div>
+        <div class="contribution_stuff">
+          <img class="contribution_image big" src="images/games/Bloodcraft/bloodcraft enem2.png" alt="GameImg" />
+          <p>Enemy movement script pt2</p>
+        </div>
+        <div class="contribution_stuff">
+          <img class="contribution_image big" src="images/games/Bloodcraft/BC pathing.gif" alt="GameImg" />
+          <p>Enemy Movement</p>
+        </div>
+      </div>
+      <div class="contribution_images d-flex flex-column flex-md-row gap-3">
+        <div class="contribution_stuff">
+          <img class="contribution_image big" src="images/games/Bloodcraft/bloodcraft crafting.gif" alt="GameImg" />
+          <p>Crafting In-action</p>
+        </div>
+        <div class="contribution_stuff">
+          <img class="contribution_image big" src="images/games/Bloodcraft/Bloodcraft bts.png" alt="GameImg" />
+          <p>Some behind-the-scenes for the crafting</p>
+        </div>
+      </div>
+      <div class="contribution_images d-flex flex-column flex-md-row gap-3">
+        <div class="contribution_stuff">
+          <video src="videos/bloodcraft craft script.mp4" controls preload="auto" class="contribution_video"></video>
+          <p>The crafting script</p>
+        </div>
+      </div>
+
+
+      <div>
+        For now, the game just contains 1 level and a tutorial. If I were to
+        revisit the game, I would recreate the crafting to be more efficient
+        and spend a little more time to add more items and test out balancing.
+        <br />
+        <br />
+        There is currently no Itch page
+      </div>
+    </div>
+  </div>
+  <div class="Game_Popup" id="Game_Popup4" style="display: none">
+    <button class="Game_back btn btn-outline-light" onclick="hideGames()">
+      Back
+    </button>
+    <div class="Game_top d-flex flex-column flex-md-row gap-5">
+      <img class="game_image" src="images/games/extinction/EXTINCTION Poster.png" alt="GameImg" />
+      <div class="Top_text">
+        <h1>EXTINCTION</h1>
+        <p>14/03/25 - 26/06/25</p>
+        <p>Unity Engine</p>
+        <p>Solo</p>
+        <p>Semester 1</p>
+      </div>
+    </div>
+    <div class="game_divider"></div>
+    <div class="Game_about">
+      <h1>About the game:</h1>
+      <div>
+        This game was created at the start of my studies, and was my first
+        attempt at creating a 2d game in Unity. <br />
+        In this game, dinosaurs have been discovered by scientists. These
+        dinosaurs were studied and eventually, broke out and caused havoc
+        around the world. <br />
+        As a last-ditch effort, scientists created a time machine, and a robot
+        specifically designed to kill the dinosaurs, and sent them back in
+        time.<br /><br />
+        Now, a few million years in the past, their goal is to burn
+        everything, and cause: Extinction!
+      </div>
+      <h1>My Contribution:</h1>
+      <div>
+        I designed everything in this game, save for the forest background and
+        the audio. <br />
+        I designed the 2d movement, and created a jetpack for the player to
+        use to be able to make large jumps and cross gaps. The player could
+        also shoot fireballs out of their hands, and also use the weapon as a
+        flamethrower.<br />
+        The flamethrower and the jetpack both used the same fuel resource, and
+        the player would have to replenish the fuel by siphoning from other
+        dead robots.<br />
+        The ideal game would have the dead robots be the player's past failed
+        attempts, however, I could not add it in time for submission. <br />
+        <br />
+        The enemies in this game were not very advanced, but still had good
+        logic. The dinosaurs could jump, switch directions randomly, and
+        attack the player. They could also chase the player if they were in
+        the enemy's view. The player could also escape the dinosaurs, and they
+        would go back to patrolling.<br />
+        The enemies occasionally get stuck, however, I would rather rewrite
+        the whole system than fix the bug.<br />
+        <br />
+        For this game specifically, I went out of my way to learn about
+        Unity's rule tiles and their limitations. I wanted the level to be
+        burnable, since the player's arsenal consited of only fire-based
+        weaponry. <br />
+        I then learned how to make different rule tiles connect from a
+        tutorial by
+        <a href="https://www.youtube.com/watch?v=FwOxLkJTXag" target="_blank">VinarkDev</a>
+        on YouTube, and set it up to work with the player's weapons.
+      </div>
+      <div class="contribution_images d-flex flex-column flex-md-row gap-3">
+        <div class="contribution_stuff">
+          <img class="contribution_image" src="images/games/extinction/ex 2.gif" alt="GameImg" />
+          <p>Main weapon</p>
+        </div>
+        <div class="contribution_stuff">
+          <img class="contribution_image" src="images/games/extinction/ex 3.gif" alt="GameImg" />
+          <p>Flamethrower and tiles being burnt</p>
+        </div>
+      </div>
+      <div class="contribution_images d-flex flex-column flex-md-row gap-3">
+        <div class="contribution_stuff">
+          <img class="contribution_image" src="images/games/extinction/ex 4.gif" alt="GameImg" />
+          <p>Health and Fuel Pickup</p>
+        </div>
+        <div class="contribution_stuff">
+          <img class="contribution_image" src="images/games/extinction/raptor prefab menu.png" alt="GameImg" />
+          <p>Raptor components</p>
+        </div>
+      </div>
+      <div class="contribution_images d-flex flex-column flex-md-row gap-3">
+        <div class="contribution_stuff">
+          <img class="contribution_image big" src="images/games/extinction/raptor move code.png" alt="GameImg" />
+          <p>Raptor move script pt1</p>
+        </div>
+        <div class="contribution_stuff">
+          <img class="contribution_image big" src="images/games/extinction/raptor move code 2.PNG" alt="GameImg" />
+          <p>Raptor move script pt2</p>
+        </div>
+      </div>
+      <div>
+        There is a lot I still want to fix about the game, like adding more
+        complex navigation to the raptors, and make the boss more interesting
+        with different phases and attacks.<br />
+        The game may not be optimised or bug-free, but I am proud of my first
+        attempt, and how far I went to learn new skills. <br />
+        <br />
+        There is currently no Itch page while I fix some issues
+      </div>
+    </div>
+  </div>
+  <div class="Game_Popup" id="Game_Popup5" style="display: none">
+    <button class="Game_back btn btn-outline-light" onclick="hideGames()">
+      Back
+    </button>
+    <div class="Game_top d-flex flex-column flex-md-row gap-5">
+      <img class="game_image" src="images/games/game hist/GameHist Poster.png" alt="GameImg" />
+      <div class="Top_text">
+        <h1>History of Turn-Based Games</h1>
+        <p>22/05/26 - 08/06/26</p>
+        <p>Unity Engine</p>
+        <p>4 Person Team</p>
+        <p>Year 2, Semester 1</p>
+      </div>
+    </div>
+    <div class="game_divider"></div>
+    <div class="Game_about">
+      <h1>About the game:</h1>
+      <div>
+        The original brief for this assignemnt was to look at 80 years of
+        history for any game genre, and create a timeline from it.<br />
+        Other groups did exactly that, and some prensented these in class as
+        big presentations.<br />
+        However, I wanted to create something more interactive than a static
+        timeline and a presentation. So I wondered: "Why not make it a
+        game?"<br />
+        After convincing my 3 other classmates, we started creating the game
+        that the Lecturer can play in-class. <br />
+        <br />
+        In this game, the player fights enemies that loosely resemble
+        characters or information from a game on the timeline. The fights are
+        a pre-recorded animation with no player input, but it fits the spirit
+        of turn-based combat<br />
+        After defeating the enemy in turn-based combat, the player reads the
+        "loot" that the enemy dropped, and gets the information of the
+        game.<br />
+        The game consists of 4 seasons, each covering the part of the timeline
+        each group member collected information on, and the player travels
+        between these seasons to progress.
+      </div>
+      <h1>My Contribution:</h1>
+      <div>
+        I created the game, since my group members had little experience with
+        the Unity Game engine. It is worth noting that my group consisted of 2
+        First Year students.<br />
+        I designed all the systems and scripts in the game, such as making the
+        player move, interacting with enemies and so on.<br />
+        One feature that I created for Quality-of-Life was a complete
+        fast-travel system between scenes. I noticed that if the player were
+        to backtrack to a previous scene, the scene would be completely reset,
+        with the player having to fight the same enemies.<br />
+        So, I created a system that keeps track of which enemies the player
+        fought previously, and kept track of which side of the level the
+        player should spawn on. This feature was unfortunately never tested by
+        the Lecturer, but I felt that without it, the game felt incomplete.
+      </div>
+      <div class="contribution_images d-flex flex-column flex-md-row gap-3">
+        <div class="contribution_stuff">
+          <img class="contribution_image" src="images/games/game hist/GH Fight.gif" alt="GameImg" />
+          <p>Fight animation</p>
+        </div>
+        <div class="contribution_stuff">
+          <img class="contribution_image" src="images/games/game hist/GH Fast-travel.gif" alt="GameImg" />
+          <p>In-game Fast Travel</p>
+        </div>
+      </div>
+      <div class="contribution_images d-flex flex-column flex-md-row gap-3">
+        <div class="contribution_stuff">
+          <img class="contribution_image" src="images/games/game hist/Fast Travel1.png" alt="GameImg" />
+          <p>Fast Travel pt1</p>
+        </div>
+        <div class="contribution_stuff">
+          <img class="contribution_image" src="images/games/game hist/Fast Travel2.png" alt="GameImg" />
+          <p>Fast Travel pt2</p>
+        </div>
+      </div>
+      <div>
+        For this project, I knew I could not make the game alone, and I could
+        not leave my group members out of the process. So, I taught them how
+        to use Unity's rule tiles to create their levels, and showed them how
+        to create the enemies and use the script I created to swap out the
+        correct enemy in the fighting animation. I also taught them how to use
+        GitHub's repository system, since all 4 members should be able to work
+        on the project at any given time. <br />
+        <br />
+        There is currently no Itch page
+      </div>
+    </div>
+  </div>
+
+  <div class="character-viewport-trap">
+    <img src="images/backgrounds/Rectangle 9.png" alt="character" id="game_char" />
+  </div>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="main.js" defer></script>
+</body>
+
 </html>

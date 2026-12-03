@@ -47,44 +47,69 @@ function hideContactPopup() {
   $("#contact_popup").hide();
 }
 $("#contact_button_popup").on("click", showContactPopup);
-$("#popup_background").on("click", hideContactPopup);
-$("#popup_content_x").on("click", hideContactPopup);
+$("#contact_popup_background").on("click", hideContactPopup);
+$("#contact_popup_x").on("click", hideContactPopup);
 
+//Clear the deep
 function showGame1() {
   window.location.href = "#portfolio/game1"; //changes the link at the top back to match the page
 }
+
+//Code snippet 1
+$("#CtD_script_1_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#CtD_script_1_content").slideToggle(300);
+
+});
+//Code snippet 2
+$("#CtD_script_2_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#CtD_script_2_content").slideToggle(300);
+
+});
+
+//Deckloop
 function showGame2() {
   window.location.href = "#portfolio/game2"; //changes the link at the top back to match the page
 }
+
+//Bloodcraft
 function showGame3() {
   window.location.href = "#portfolio/game3"; //changes the link at the top back to match the page
 }
+
+//Extinction
 function showGame4() {
   window.location.href = "#portfolio/game4"; //changes the link at the top back to match the page
 }
+
+//Game hist
 function showGame5() {
   window.location.href = "#portfolio/game5"; //changes the link at the top back to match the page
 }
+
 function hideGames() {
   window.location.href = "#portfolio"; //changes the link at the top back to portfolio to match the page
 }
 
 //CHARACTER POPUP
-function hideChar()
-{
+function hideChar() {
   $("#game_char").removeClass("rotate-in");
   $("#game_char").removeClass("rotate-out");
   $("#game_char").hide();
 }
 var newXPos = -1;
-function showChar(which)
-{
+function showChar(which) {
   newXPos = -1;
   $("#game_char").css("scale", "1 1");
   $("#game_char").css("left", -($("#game_char").innerWidth() * 1.2) + "px"); //first side will always be left
   $("#game_char").css("top", 200 + "px"); //will always start at the top
 
-  switch (which){
+  switch (which) {
     case 1:
       $("#game_char").attr("src", "images/characters/Ctd char.png");
       break;
@@ -110,39 +135,36 @@ function showChar(which)
   $("#game_char").show();
   CharIn();
 }
-function CharIn()
-{
+function CharIn() {
   $("#game_char").removeClass("rotate-out");
   $("#game_char").addClass("rotate-in");
 }
-function CharOut()
-{
+function CharOut() {
   $("#game_char").removeClass("rotate-in");
   $("#game_char").addClass("rotate-out");
 }
 
-function newSpot()
-{
+function newSpot() {
   const maxFloored = Math.floor($(".active_page").innerHeight() - $("#game_char").innerHeight() - 50); //max downward position
   const newYPos = Math.floor(Math.random() * (maxFloored - 100 + 1) + 100);
   $("#game_char").css("top", newYPos + "px");
 
   newXPos *= -1;
-  if(newXPos === 1) //right side
+  if (newXPos === 1) //right side
   {
     $("#game_char").css("scale", "-1 1");
-    $("#game_char").css("left", $(".active_page").innerWidth() -($("#game_char").innerWidth() * 0.8) + "px");
+    $("#game_char").css("left", $(".active_page").innerWidth() - ($("#game_char").innerWidth() * 0.8) + "px");
   }
-  else if(newXPos === -1) //left side
+  else if (newXPos === -1) //left side
   {
     $("#game_char").css("scale", "1 1");
     $("#game_char").css("left", -($("#game_char").innerWidth() * 1.2) + "px");
   }
-  
+
 }
 const bubbleSound = new Audio("sounds/dragon-studio-bubble-pop-406640.mp3");
 bubbleSound.volume = 0.7;
-$("#game_char").on("click", function(){
+$("#game_char").on("click", function () {
   CharOut();
   bubbleSound.currentTime = 0; //resets the sound
   bubbleSound.play();
@@ -157,7 +179,7 @@ $("#game_char").on("click", function(){
 
 $("#game_char").on("click", pop);
 
-function pop (e) {
+function pop(e) {
   // Quick check if user clicked the button using a keyboard
   if (e.clientX === 0 && e.clientY === 0) {
     const bbox = document.querySelector('#game_char').getBoundingClientRect();
@@ -177,17 +199,17 @@ function pop (e) {
   }
 }
 
-function createParticle (x, y) {
+function createParticle(x, y) {
   const particle = document.createElement('particle');
   document.body.appendChild(particle);
-  
+
   // Calculate a random size from 5px to 25px
   const size = Math.floor(Math.random() * 20 + 5);
   particle.style.width = `${size}px`;
   particle.style.height = `${size}px`;
   // Generate a random color in a rainbow palette
   particle.style.background = `hsl(${Math.random() * 360}, 80%, 55%)`;
-  
+
   // Generate a random x & y destination within a distance of 75px from the mouse
   const destinationX = x + (Math.random() - 0.5) * 2 * 75;
   const destinationY = y + (Math.random() - 0.5) * 2 * 75;
@@ -212,12 +234,33 @@ function createParticle (x, y) {
     // Delay every particle with a random value of 200ms
     delay: Math.random() * 200
   });
-  
+
   // When the animation is complete, remove the element from the DOM
   animation.onfinish = () => {
     particle.remove();
   };
 }
+
+
+//C sharp scripts
+$(document).ready(function () {
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/ClearTheDeep-Old/refs/heads/main/Assets/Scripts/Item.cs",
+    function (data) {
+      $("#CtD_code_1").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#CtD_code_1")[0]);
+    }
+  );
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Clear-The-Deep/refs/heads/main/Assets/Scripts/Player/Grabbing.cs",
+    function (data) {
+      $("#CtD_code_2").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#CtD_code_2")[0]);
+    }
+  );
+
+});
+
 
 //I DID THE FOLLOWING SECTION BECAUSE IT BOTHERED ME THAT THE LINK AT THE TOP WOULDNT MATCH THE PAGE
 //THIS IS THE PAGE CHANGING FUNCTION
@@ -225,7 +268,7 @@ $(window).on("hashchange", function () {
   var currentHash = window.location.hash;
 
   const pages = $(".pages");
-  
+
   // Mobile navbar Menu Auto-Collapse
   if (navbarCollapseEl.hasClass("show")) {
     bootstrap.Collapse.getOrCreateInstance(navbarCollapseEl).hide();
@@ -261,11 +304,11 @@ $(window).on("hashchange", function () {
     case "#contact":
       pages.hide();
       $(".active_page").hide().removeClass("active_page");
-      $("#contact_page").show().addClass("active_page");   
+      $("#contact_page").show().addClass("active_page");
       hideContactPopup();
       showChar(6);
       break;
-    
+
     case "#portfolio/game1":
       pages.hide();
       $(".active_page").hide().removeClass("active_page");
@@ -301,7 +344,7 @@ $(window).on("hashchange", function () {
       showChar(4);
       break;
 
-    default:      
+    default:
       $(".active_page").hide().removeClass("active_page");
       hideContactPopup();
       hideChar();
