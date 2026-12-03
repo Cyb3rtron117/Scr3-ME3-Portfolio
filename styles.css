@@ -461,7 +461,7 @@ html, body {
 {
     width: 100%;
     margin: 20px 0px;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
 }
 .contribution_image

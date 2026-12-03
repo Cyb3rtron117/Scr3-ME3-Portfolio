@@ -54,7 +54,6 @@ $("#contact_popup_x").on("click", hideContactPopup);
 function showGame1() {
   window.location.href = "#portfolio/game1"; //changes the link at the top back to match the page
 }
-
 //Code snippet 1
 $("#CtD_script_1_toggle").click(function () {
 
@@ -81,6 +80,38 @@ function showGame2() {
 function showGame3() {
   window.location.href = "#portfolio/game3"; //changes the link at the top back to match the page
 }
+//Code snippet 1
+$("#BC_script_1_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#BC_script_1_content").slideToggle(300);
+
+});
+//Code snippet 2
+$("#BC_script_2_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#BC_script_2_content").slideToggle(300);
+
+});
+//Code snippet 3
+$("#BC_script_3_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#BC_script_3_content").slideToggle(300);
+
+});
+//Code snippet 4
+$("#BC_script_4_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#BC_script_4_content").slideToggle(300);
+
+});
 
 //Extinction
 function showGame4() {
@@ -244,6 +275,7 @@ function createParticle(x, y) {
 
 //C sharp scripts
 $(document).ready(function () {
+  //Clear the deep
   $.get("https://raw.githubusercontent.com/Cyb3rtron117/ClearTheDeep-Old/refs/heads/main/Assets/Scripts/Item.cs",
     function (data) {
       $("#CtD_code_1").text(data);
@@ -256,6 +288,36 @@ $(document).ready(function () {
       $("#CtD_code_2").text(data);
       // Apply syntax highlighting
       hljs.highlightElement($("#CtD_code_2")[0]);
+    }
+  );
+
+  //bloodcraft
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Scripting2-Game/refs/heads/main/Assets/Scripts/Enemy/EnemyMove.cs",
+    function (data) {
+      $("#BC_code_1").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#BC_code_1")[0]);
+    }
+  );
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Scripting2-Game/refs/heads/main/Assets/Scripts/Enemy/TargetArea.cs",
+    function (data) {
+      $("#BC_code_2").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#BC_code_2")[0]);
+    }
+  );
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Scripting2-Game/refs/heads/main/Assets/Scripts/Crafting/Crafting.cs",
+    function (data) {
+      $("#BC_code_3").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#BC_code_3")[0]);
+    }
+  );
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Scripting2-Game/refs/heads/main/Assets/Scripts/Crafting/Recipe%20Script.cs",
+    function (data) {
+      $("#BC_code_4").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#BC_code_4")[0]);
     }
   );
 
