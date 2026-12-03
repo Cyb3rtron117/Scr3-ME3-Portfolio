@@ -112,6 +112,14 @@ $("#BC_script_4_toggle").click(function () {
   $("#BC_script_4_content").slideToggle(300);
 
 });
+//Code snippet 5
+$("#BC_script_5_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#BC_script_5_content").slideToggle(300);
+
+});
 
 //Extinction
 function showGame4() {
@@ -292,32 +300,39 @@ $(document).ready(function () {
   );
 
   //bloodcraft
-  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Scripting2-Game/refs/heads/main/Assets/Scripts/Enemy/EnemyMove.cs",
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Scripting2-Game/refs/heads/main/Assets/Scripts/Enemy/Enemy.cs",
     function (data) {
       $("#BC_code_1").text(data);
       // Apply syntax highlighting
       hljs.highlightElement($("#BC_code_1")[0]);
     }
   );
-  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Scripting2-Game/refs/heads/main/Assets/Scripts/Enemy/TargetArea.cs",
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Scripting2-Game/refs/heads/main/Assets/Scripts/Enemy/EnemyMove.cs",
     function (data) {
       $("#BC_code_2").text(data);
       // Apply syntax highlighting
       hljs.highlightElement($("#BC_code_2")[0]);
     }
   );
-  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Scripting2-Game/refs/heads/main/Assets/Scripts/Crafting/Crafting.cs",
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Scripting2-Game/refs/heads/main/Assets/Scripts/Enemy/TargetArea.cs",
     function (data) {
       $("#BC_code_3").text(data);
       // Apply syntax highlighting
       hljs.highlightElement($("#BC_code_3")[0]);
     }
   );
-  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Scripting2-Game/refs/heads/main/Assets/Scripts/Crafting/Recipe%20Script.cs",
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Scripting2-Game/refs/heads/main/Assets/Scripts/Crafting/Crafting.cs",
     function (data) {
       $("#BC_code_4").text(data);
       // Apply syntax highlighting
       hljs.highlightElement($("#BC_code_4")[0]);
+    }
+  );
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Scripting2-Game/refs/heads/main/Assets/Scripts/Crafting/Recipe%20Script.cs",
+    function (data) {
+      $("#BC_code_5").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#BC_code_5")[0]);
     }
   );
 
