@@ -125,6 +125,38 @@ $("#BC_script_5_toggle").click(function () {
 function showGame4() {
   window.location.href = "#portfolio/game4"; //changes the link at the top back to match the page
 }
+//Code snippet 1
+$("#Ext_script_1_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#Ext_script_1_content").slideToggle(300);
+
+});
+//Code snippet 2
+$("#Ext_script_2_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#Ext_script_2_content").slideToggle(300);
+
+});
+//Code snippet 3
+$("#Ext_script_3_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#Ext_script_3_content").slideToggle(300);
+
+});
+//Code snippet 4
+$("#Ext_script_4_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#Ext_script_4_content").slideToggle(300);
+
+});
 
 //Game hist
 function showGame5() {
@@ -336,6 +368,35 @@ $(document).ready(function () {
     }
   );
 
+  //extinction
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Extinction/refs/heads/main/Assets/Scripts/PlayerManager.cs",
+    function (data) {
+      $("#Ext_code_1").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#Ext_code_1")[0]);
+    }
+  );
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Extinction/refs/heads/main/Assets/Scripts/Thermite.cs",
+    function (data) {
+      $("#Ext_code_2").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#Ext_code_2")[0]);
+    }
+  );
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Extinction/refs/heads/main/Assets/Scripts/Flamethrower.cs",
+    function (data) {
+      $("#Ext_code_3").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#Ext_code_3")[0]);
+    }
+  );
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Extinction/refs/heads/main/Assets/Scripts/behaviours/raptor/RaptorBehaviour.cs",
+    function (data) {
+      $("#Ext_code_4").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#Ext_code_4")[0]);
+    }
+  );
 });
 
 

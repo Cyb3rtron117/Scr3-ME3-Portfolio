@@ -644,6 +644,7 @@
         would go back to patrolling.<br />
         The enemies occasionally get stuck, however, I would rather rewrite
         the whole system than fix the bug.<br />
+        All of the dinosaurs have similar behavior scripts with minor tweaks.<br />
         <br />
         For this game specifically, I went out of my way to learn about
         Unity's rule tiles and their limitations. I wanted the level to be
@@ -654,6 +655,7 @@
         <a href="https://www.youtube.com/watch?v=FwOxLkJTXag" target="_blank">VinarkDev</a>
         on YouTube, and set it up to work with the player's weapons.
       </div>
+      <h4>Player components:</h4>
       <div class="contribution_images d-flex flex-column flex-md-row gap-3">
         <div class="contribution_stuff">
           <img class="contribution_image" src="images/games/extinction/ex 2.gif" alt="GameImg" />
@@ -663,27 +665,72 @@
           <img class="contribution_image" src="images/games/extinction/ex 3.gif" alt="GameImg" />
           <p>Flamethrower and tiles being burnt</p>
         </div>
-      </div>
-      <div class="contribution_images d-flex flex-column flex-md-row gap-3">
         <div class="contribution_stuff">
-          <img class="contribution_image" src="images/games/extinction/ex 4.gif" alt="GameImg" />
+          <img class="contribution_image big" src="images/games/extinction/ex 4.gif" alt="GameImg" />
           <p>Health and Fuel Pickup</p>
         </div>
-        <div class="contribution_stuff">
-          <img class="contribution_image" src="images/games/extinction/raptor prefab menu.png" alt="GameImg" />
-          <p>Raptor components</p>
+      </div>
+
+      <div class="script_container"> <!--Script 1-->
+        <div class="script_dropdown" id="Ext_script_1_toggle">
+          <span>View player movement Script</span>
+          <span class="dropdown_arrow">▼</span>
+        </div>
+
+        <div class="script_dropdown_content" id="Ext_script_1_content">
+
+          <pre><code id="Ext_code_1" class="language-csharp"></code></pre>
+
         </div>
       </div>
+      <div class="script_container"> <!--Script 2-->
+        <div class="script_dropdown" id="Ext_script_2_toggle">
+          <span>View shooting Script</span>
+          <span class="dropdown_arrow">▼</span>
+        </div>
+
+        <div class="script_dropdown_content" id="Ext_script_2_content">
+
+          <pre><code id="Ext_code_2" class="language-csharp"></code></pre>
+
+        </div>
+      </div>
+      <div class="script_container"> <!--Script 3-->
+        <div class="script_dropdown" id="Ext_script_3_toggle">
+          <span>View flamethrower Script</span>
+          <span class="dropdown_arrow">▼</span>
+        </div>
+
+        <div class="script_dropdown_content" id="Ext_script_3_content">
+
+          <pre><code id="Ext_code_3" class="language-csharp"></code></pre>
+
+        </div>
+      </div>
+
+      <h4>Raptor components:</h4>
+
       <div class="contribution_images d-flex flex-column flex-md-row gap-3">
         <div class="contribution_stuff">
-          <img class="contribution_image big" src="images/games/extinction/raptor move code.png" alt="GameImg" />
-          <p>Raptor move script pt1</p>
-        </div>
-        <div class="contribution_stuff">
-          <img class="contribution_image big" src="images/games/extinction/raptor move code 2.PNG" alt="GameImg" />
-          <p>Raptor move script pt2</p>
+          <img class="contribution_image" src="images/games/extinction/raptor prefab menu.png" alt="GameImg" />
+          <p>Raptor inspector view</p>
         </div>
       </div>
+
+      <div class="script_container"> <!--Script 4-->
+        <div class="script_dropdown" id="Ext_script_4_toggle">
+          <span>View Raptor behavior Script</span>
+          <span class="dropdown_arrow">▼</span>
+        </div>
+
+        <div class="script_dropdown_content" id="Ext_script_4_content">
+
+          <pre><code id="Ext_code_4" class="language-csharp"></code></pre>
+
+        </div>
+      </div>
+
+
       <div>
         There is a lot I still want to fix about the game, like adding more
         complex navigation to the raptors, and make the boss more interesting
@@ -691,7 +738,10 @@
         The game may not be optimised or bug-free, but I am proud of my first
         attempt, and how far I went to learn new skills. <br />
         <br />
-        There is currently no Itch page while I fix some issues
+        There is currently no Itch page.
+        <br />
+        You can see the Github repository for this game
+        <a target="_blank" href="https://github.com/Cyb3rtron117/Extinction">Here</a>.
       </div>
     </div>
   </div>
