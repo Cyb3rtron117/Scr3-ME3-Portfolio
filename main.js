@@ -162,6 +162,54 @@ $("#Ext_script_4_toggle").click(function () {
 function showGame5() {
   window.location.href = "#portfolio/game5"; //changes the link at the top back to match the page
 }
+//Code snippet 1
+$("#GH_script_1_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#GH_script_1_content").slideToggle(300);
+
+});
+//Code snippet 2
+$("#GH_script_2_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#GH_script_2_content").slideToggle(300);
+
+});
+//Code snippet 3
+$("#GH_script_3_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#GH_script_3_content").slideToggle(300);
+
+});
+//Code snippet 4
+$("#GH_script_4_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#GH_script_4_content").slideToggle(300);
+
+});
+//Code snippet 5
+$("#GH_script_5_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#GH_script_5_content").slideToggle(300);
+
+});
+//Code snippet 6
+$("#GH_script_6_toggle").click(function () {
+
+  $(this).toggleClass("active");
+
+  $("#GH_script_6_content").slideToggle(300);
+
+});
 
 function hideGames() {
   window.location.href = "#portfolio"; //changes the link at the top back to portfolio to match the page
@@ -395,6 +443,50 @@ $(document).ready(function () {
       $("#Ext_code_4").text(data);
       // Apply syntax highlighting
       hljs.highlightElement($("#Ext_code_4")[0]);
+    }
+  );
+
+  //game history
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Game-History-Timeline-Game/refs/heads/main/Assets/Scripts/PlayerManager.cs",
+    function (data) {
+      $("#GH_code_1").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#GH_code_1")[0]);
+    }
+  );
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Game-History-Timeline-Game/refs/heads/main/Assets/Scripts/Fighting.cs",
+    function (data) {
+      $("#GH_code_2").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#GH_code_2")[0]);
+    }
+  );
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Game-History-Timeline-Game/refs/heads/main/Assets/Scripts/Enemy.cs",
+    function (data) {
+      $("#GH_code_3").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#GH_code_3")[0]);
+    }
+  );
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Game-History-Timeline-Game/refs/heads/main/Assets/Scripts/Fast%20Travel.cs",
+    function (data) {
+      $("#GH_code_4").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#GH_code_4")[0]);
+    }
+  );
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Game-History-Timeline-Game/refs/heads/main/Assets/Scripts/SceneTracker.cs",
+    function (data) {
+      $("#GH_code_5").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#GH_code_5")[0]);
+    }
+  );
+  $.get("https://raw.githubusercontent.com/Cyb3rtron117/Game-History-Timeline-Game/refs/heads/main/Assets/Scripts/SceneComplete.cs",
+    function (data) {
+      $("#GH_code_6").text(data);
+      // Apply syntax highlighting
+      hljs.highlightElement($("#GH_code_6")[0]);
     }
   );
 });
